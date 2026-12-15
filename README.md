@@ -1,6 +1,6 @@
 # Pixel Beat
 
-macOS · iPadOS · iOS · Windows · Android
+macOS · iPadOS · iOS · Windows · Android · Fire TV
 
 # Privacy policy
 
@@ -8,7 +8,7 @@ Pixel Beat analyses sound on your device to animate the cubes. It does not send 
 
 You can use Pixel Beat without creating an account with us. The app has no ads or third-party analytics. Ross Gribben does not sell your information or use it to track you across apps or websites.
 
-Ross Gribben publishes Pixel Beat and is responsible for the personal information described below. Last updated 14 December 2026.
+Ross Gribben publishes Pixel Beat and is responsible for the personal information described below. Last updated 15 December 2026.
 
 [rossgribben93@gmail.com](mailto:rossgribben93@gmail.com)
 
@@ -33,6 +33,10 @@ Pixel Beat reads the sound playing through the default output device using Windo
 **Android**
 
 Android asks for audio recording permission and displays a screen-sharing prompt. Pixel Beat uses these permissions to receive sound from apps that allow playback capture. It runs a foreground service during capture and does not request screen frames. Use Android’s sharing controls to end the session.
+
+**Fire TV**
+
+Fire TV calls the permission needed for the playback visualiser Microphone. Pixel Beat uses it to analyse the sound playing on your device. It never opens the microphone. When a compatible player makes the track title and artist available, the app displays them on your TV. Pixel Beat does not save or send this information or your audio. The remote can send playback commands to the active player. Leave the app to stop analysis, or choose Silent demo to run without audio access. You can revoke access in the Fire TV app permissions. Your visual settings are stored on this device.
 
 To use Pixel Beat without capturing other apps, choose Demo or open an audio file. You can also withdraw permissions in your device settings where available.
 
