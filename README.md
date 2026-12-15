@@ -58,6 +58,8 @@ Settings remain on your device between sessions. You can delete personal looks i
 
 Where Pixel Beat Pro is available, the store handles payment and associates the purchase with your store account. Pixel Beat checks purchase status to unlock Pro, restore access and respond to refunds. On Apple devices, the app checks verified transactions through StoreKit. It does not send receipts to a developer server or receive your card number.
 
+On Fire TV, Amazon handles checkout. Pixel Beat checks an app-specific Amazon user ID and Pixel Beat purchase history to unlock and restore Pro, and confirms fulfilment with Amazon. The app keeps these details in memory and sends no receipts to a developer server.
+
 The store may provide Ross with sales, refund and transaction reports. These are used to manage purchases, answer support requests and meet accounting obligations. Store records are subject to the store’s own retention rules. Deleting Pixel Beat does not cancel a purchase or erase those records.
 
 ## Diagnostics and your choices
